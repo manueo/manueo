@@ -1,4 +1,4 @@
-# Manuel Laister
+# Manuel Laister alias MANUEO
 
 Senior software developer in Vienna. I have been building web applications since 1999, mostly with PHP, Laravel and WordPress, on Linux and Docker.
 
